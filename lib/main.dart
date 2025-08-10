@@ -1,7 +1,13 @@
+
 import 'package:flutter/material.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
+import 'package:spp/core/services/supabase_service.dart';
 import 'package:spp/presentation/screens/home_screen.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await dotenv.load(fileName: ".env");
+  await SupabaseService.initialize();
   runApp(const MyApp());
 }
 
