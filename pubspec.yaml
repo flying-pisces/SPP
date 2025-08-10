@@ -35,23 +35,14 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
 
-  # -- Hardware Communication Packages --
-  # It's recommended to check for the latest versions on pub.dev
+  # For Supabase integration (Backend as a Service)
+  supabase_flutter: ^2.5.3
+
+  # For loading environment variables from a .env file
+  flutter_dotenv: ^5.1.0
 
   # For Serial Port communication
-  # flutter_libserialport: ^0.3.0
-
-  # For Bluetooth Low Energy
-  # flutter_blue_plus: ^1.15.9
-
-  # For USB/HID devices
-  # flutter_hid: ^0.1.1
-
-  # For more complex networking tasks (HTTP/2, interceptors, etc.)
-  # dio: ^5.4.0
-
-  # For Supabase integration (Backend as a Service)
-  # supabase_flutter: ^2.0.0
+  flutter_libserialport: ^0.3.0
 
 dev_dependencies:
   flutter_test:
@@ -76,7 +67,8 @@ flutter:
   uses-material-design: true
 
   # To add assets to your application, add an assets section, like this:
-  # assets:
+  assets:
+    - .env
   #   - images/a_dot_burr.jpeg
   #   - images/a_dot_ham.jpeg
 
